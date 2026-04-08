@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operix — AI Automation Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #0e0e0e;
+      --paper: #f7f4ef;
+      --accent: #1a6b4a;
+      --accent-light: #d4ede3;
+      --muted: #6b6b6b;
+      --border: #ddd9d0;
+      --serif: 'DM Serif Display', Georgia, serif;
+      --sans: 'DM Sans', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--paper);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 60px;
+    }
+    .nav-brand {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .nav-links { display: flex; gap: 1.5rem; }
+    .nav-links a {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* HERO */
+    .hero {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 5rem 2rem 3rem;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 100px;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      line-height: 1.15;
+      margin-bottom: 1.2rem;
+      color: var(--ink);
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* DIVIDER */
+    .divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 0;
+    }
+
+    /* LEGAL SECTION */
+    .legal-section {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+    .legal-section + .legal-section {
+      border-top: 1px solid var(--border);
+    }
+
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .legal-section h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 3vw, 2.1rem);
+      margin-bottom: 0.4rem;
+      color: var(--ink);
+    }
+    .effective-date {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+    }
+
+    .legal-section h3 {
+      font-family: var(--sans);
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin: 2rem 0 0.5rem;
+      color: var(--ink);
+      letter-spacing: 0.01em;
+    }
+    .legal-section p {
+      color: #3a3a3a;
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+    .legal-section ul {
+      padding-left: 1.4rem;
+      margin-bottom: 0.75rem;
+    }
+    .legal-section ul li {
+      color: #3a3a3a;
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+
+    /* CONTACT BOX */
+    .contact-box {
+      background: var(--accent-light);
+      border: 1px solid #b5dccb;
+      border-radius: 8px;
+      padding: 1.5rem 1.8rem;
+      margin-top: 2rem;
+    }
+    .contact-box p { color: #1a4a35; font-size: 0.92rem; margin: 0; }
+    .contact-box a { color: var(--accent); font-weight: 600; text-decoration: none; }
+
+    /* FOOTER */
+    footer {
+      background: var(--ink);
+      color: #aaa;
+      text-align: center;
+      padding: 2.5rem 2rem;
+      font-size: 0.82rem;
+    }
+    footer a { color: #ccc; text-decoration: none; margin: 0 0.8rem; }
+    footer a:hover { color: #fff; }
+    .footer-brand {
+      font-family: var(--serif);
+      color: #fff;
+      font-size: 1.1rem;
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 0 1rem; }
+      .nav-links { gap: 1rem; }
+      .hero, .legal-section { padding-left: 1.2rem; padding-right: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#" class="nav-brand">Operix</a>
+    <div class="nav-links">
+      <a href="#terms">Terms</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#refund">Refund</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <span class="hero-tag">AI Automation for Small Business</span>
+    <h1>Smarter workflows,<br><em>starting with a hello.</em></h1>
+    <p>Operix builds AI-powered phone receptionists and automation tools that help small businesses run more efficiently.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <!-- TERMS OF SERVICE -->
+  <section class="legal-section" id="terms">
+    <div class="section-label">Legal</div>
+    <h2>Terms of Service</h2>
+    <p class="effective-date">Effective date: April 1, 2025 &nbsp;·&nbsp; Last updated: April 6, 2026</p>
+
+    <p>These Terms of Service ("Terms") govern your use of the services provided by Operix ("we," "us," or "our"), including our AI phone receptionist, automation tools, and related digital products. By accessing or using our services, you agree to be bound by these Terms.</p>
+
+    <h3>1. Services</h3>
+    <p>Operix provides AI-powered business automation services, including AI phone receptionists, chatbots, and workflow automation tools, delivered as software-as-a-service (SaaS) subscriptions. Services are provided digitally and do not include physical goods.</p>
+
+    <h3>2. Eligibility</h3>
+    <p>You must be at least 18 years old and have the legal authority to enter into a binding agreement on behalf of yourself or your business. By using our services, you represent that you meet these requirements.</p>
+
+    <h3>3. Account Registration</h3>
+    <p>To access certain features, you may need to create an account. You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your account. You agree to notify us immediately of any unauthorized use.</p>
+
+    <h3>4. Subscriptions and Billing</h3>
+    <p>Our services are offered on a subscription basis. Billing is handled through our payment processor, Paddle.com, who acts as the Merchant of Record. By subscribing, you authorize recurring charges to your payment method. Prices are displayed at the time of purchase and may be subject to change with notice.</p>
+
+    <h3>5. Acceptable Use</h3>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use the service for any unlawful purpose or in violation of any applicable regulations</li>
+      <li>Attempt to reverse-engineer, decompile, or copy our software</li>
+      <li>Use our AI systems to generate misleading, harmful, or deceptive content</li>
+      <li>Resell or sublicense our services without prior written consent</li>
+      <li>Interfere with or disrupt the integrity of our services or infrastructure</li>
+    </ul>
+
+    <h3>6. Intellectual Property</h3>
+    <p>All content, software, and materials provided by Operix are the exclusive property of Operix or its licensors and are protected by applicable intellectual property laws. You are granted a limited, non-exclusive, non-transferable license to use our services for your internal business purposes.</p>
+
+    <h3>7. Limitation of Liability</h3>
+    <p>To the maximum extent permitted by law, Operix shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of, or inability to use, our services. Our total liability shall not exceed the amount paid by you in the three months preceding the claim.</p>
+
+    <h3>8. Disclaimer of Warranties</h3>
+    <p>Our services are provided "as is" and "as available" without any warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.</p>
+
+    <h3>9. Termination</h3>
+    <p>We reserve the right to suspend or terminate your account and access to our services at our sole discretion, without notice, for conduct that we believe violates these Terms or is harmful to other users, us, or third parties.</p>
+
+    <h3>10. Governing Law</h3>
+    <p>These Terms shall be governed by and construed in accordance with the laws of the State of New Jersey, United States, without regard to its conflict of law provisions.</p>
+
+    <h3>11. Changes to Terms</h3>
+    <p>We may update these Terms from time to time. We will notify you of material changes by posting the new Terms on this page with an updated effective date. Continued use of our services after changes constitutes acceptance of the new Terms.</p>
+
+    <h3>12. Contact</h3>
+    <div class="contact-box">
+      <p>For questions about these Terms, please contact us at <a href="/cdn-cgi/l/email-protection#69010c05050629080707100c06070e470800"><span class="__cf_email__" data-cfemail="e8808d848487a8898686918d87868fc68981">[email&#160;protected]</span></a></p>
+    </div>
+  </section>
+
+  <!-- PRIVACY POLICY -->
+  <section class="legal-section" id="privacy">
+    <div class="section-label">Legal</div>
+    <h2>Privacy Policy</h2>
+    <p class="effective-date">Effective date: April 1, 2025 &nbsp;·&nbsp; Last updated: April 6, 2026</p>
+
+    <p>This Privacy Policy explains how Operix ("we," "us," or "our") collects, uses, and protects information about you when you use our services.</p>
+
+    <h3>1. Information We Collect</h3>
+    <p>We may collect the following types of information:</p>
+    <ul>
+      <li><strong>Account information:</strong> Name, email address, business name, and phone number when you register</li>
+      <li><strong>Payment information:</strong> Processed securely by Paddle; we do not store card details</li>
+      <li><strong>Usage data:</strong> Logs of how you use our services, including feature usage and session data</li>
+      <li><strong>Communications:</strong> Messages or support requests you send us</li>
+      <li><strong>Call data:</strong> For AI phone receptionist services, call recordings and transcripts as configured by you</li>
+    </ul>
+
+    <h3>2. How We Use Your Information</h3>
+    <p>We use the information we collect to:</p>
+    <ul>
+      <li>Provide, maintain, and improve our services</li>
+      <li>Process payments and manage your subscription</li>
+      <li>Send service-related communications and updates</li>
+      <li>Respond to your support requests</li>
+      <li>Monitor and analyze usage to improve our products</li>
+      <li>Comply with legal obligations</li>
+    </ul>
+
+    <h3>3. Sharing of Information</h3>
+    <p>We do not sell your personal information. We may share information with:</p>
+    <ul>
+      <li><strong>Service providers:</strong> Third-party vendors who help us operate our services (e.g., cloud hosting, payment processing, communication APIs)</li>
+      <li><strong>Legal authorities:</strong> When required by law or to protect our rights</li>
+      <li><strong>Business transfers:</strong> In the event of a merger, acquisition, or sale of assets</li>
+    </ul>
+
+    <h3>4. Data Retention</h3>
+    <p>We retain your data for as long as your account is active or as needed to provide services. You may request deletion of your data at any time by contacting us. We will delete or anonymize your data within 30 days of a verified request, unless retention is required by law.</p>
+
+    <h3>5. Security</h3>
+    <p>We implement industry-standard security measures to protect your information, including encryption in transit and at rest. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>
+
+    <h3>6. Your Rights</h3>
+    <p>Depending on your location, you may have the right to access, correct, or delete your personal data. To exercise these rights, please contact us at the address below.</p>
+
+    <h3>7. Cookies</h3>
+    <p>Our website may use cookies to improve your browsing experience. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent.</p>
+
+    <h3>8. Contact</h3>
+    <div class="contact-box">
+      <p>For privacy-related inquiries, contact us at <a href="/cdn-cgi/l/email-protection#b9d1dcd5d5d6f9d8d7d7c0dcd6d7de97d8d0"><span class="__cf_email__" data-cfemail="38505d54545778595656415d57565f165951">[email&#160;protected]</span></a></p>
+    </div>
+  </section>
+
+  <!-- REFUND POLICY -->
+  <section class="legal-section" id="refund">
+    <div class="section-label">Legal</div>
+    <h2>Refund Policy</h2>
+    <p class="effective-date">Effective date: April 1, 2025 &nbsp;·&nbsp; Last updated: April 6, 2026</p>
+
+    <p>We want you to be satisfied with Operix. This Refund Policy outlines the conditions under which refunds may be issued.</p>
+
+    <h3>1. Subscription Refunds</h3>
+    <p>We offer a <strong>7-day money-back guarantee</strong> for new subscribers. If you are not satisfied with our service within the first 7 days of your initial subscription, you may request a full refund. Requests must be submitted within 7 days of your purchase date.</p>
+
+    <h3>2. Renewal Charges</h3>
+    <p>Subscription renewals are non-refundable unless there is a technical issue on our end that prevented you from accessing the service. We send reminder emails before renewal charges occur so you have the opportunity to cancel in advance.</p>
+
+    <h3>3. Cancellation</h3>
+    <p>You may cancel your subscription at any time through your account dashboard. Cancellation takes effect at the end of your current billing period. You will retain access to the service until the end of the paid period. We do not provide prorated refunds for partial months.</p>
+
+    <h3>4. Exceptions</h3>
+    <p>Refunds may be granted outside of the above policy at our discretion in cases of:</p>
+    <ul>
+      <li>Extended service outages caused by us (exceeding 24 hours)</li>
+      <li>Duplicate charges due to a billing error</li>
+      <li>Other exceptional circumstances reviewed on a case-by-case basis</li>
+    </ul>
+
+    <h3>5. How to Request a Refund</h3>
+    <p>To request a refund, please contact us with your account email and the reason for your request. We will respond within 3 business days. Approved refunds are processed through Paddle and typically appear within 5–10 business days depending on your payment method.</p>
+
+    <div class="contact-box">
+      <p>Submit refund requests to <a href="/cdn-cgi/l/email-protection#630b060f0f0c23020d0d1a060c0d044d020a"><span class="__cf_email__" data-cfemail="49212c25252609282727302c26272e672820">[email&#160;protected]</span></a> — please include your order ID a
